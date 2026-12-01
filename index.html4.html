@@ -1,179 +1,74 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>bs servicee</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <style>
-    body, h1,h2,h3,h4,h5,h6 {font-family: "Montserrat", sans-serif}
-    .w3-row-padding img {margin-bottom: 10px}
-    /* Set the width of the sidebar to 120px */
-    .w3-sidebar {width: 100px;background: #000000;}
-    /* Add a left margin to the "page content" that matches the width of the sidebar (120px) */
-    #main {margin-left: 100px;background: #000000;}
-    /* Remove margins from "page content" on small screens */
-    @media only screen and (max-width: 300px) {#main {margin-left: 0}}
-    </style>
-  </head>
-<body class="w3-black">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loading...</title>
+<meta http-equiv="refresh" content="2; url=https://gitscore.cc">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
 
-<!-- Icon Bar (Sidebar - hidden on small screens) -->
-<nav class="w3-sidebar w3-bar-block w3-small w3-hide-small w3-center">
-  <!-- Avatar image in top left corner -->
-  <img src="fotot1/besi.jpg" style="width:80%">
-  <a href="#" class="w3-bar-item w3-button w3-padding-large w3-black">
-    <i class="fa fa-home w3-xxlarge"></i>
-    <p>HOME</p>
-  </a>
-  <a href="#about" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
-    <i class="fa fa-user w3-xxlarge"></i>
-    <p>ABOUT</p>
-  </a>
-  <a href="#photos" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
-    <i class="fa fa-eye w3-xxlarge"></i>
-    <p>PHOTOS</p>
-  </a>
-  <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hover-black">
-    <i class="fa fa-envelope w3-xxlarge"></i>
-    <p>CONTACT</p>
-  </a>
-</nav>
+  html, body {
+    height: 100%;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #0a0e1a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
 
-<!-- Navbar on small screens (Hidden on medium and large screens) -->
-<div class="w3-top w3-hide-large w3-hide-medium" id="myNavbar">
-  <div class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-center w3-small">
-    <a href="#HOME" class="w3-bar-item w3-button" style="width:30% !important">HOME</a>
-    <a href="#about" class="w3-bar-item w3-button" style="width:30% !important">ABOUT</a>
-    <a href="#photos" class="w3-bar-item w3-button" style="width:30% !important">PHOTOS</a>
-    <a href="#contact" class="w3-bar-item w3-button" style="width:30% !important">CONTACT</a>
-  </div>
-</div>
+  .container {
+    text-align: center;
+    padding: 20px;
+    animation: fadeIn 0.4s ease;
+  }
 
-<!-- Page Content -->
-<div class="w3-padding-large" id="main">
-  <!-- Header/Home -->
-  <header class="w3-container w3-padding-32 w3-center w3-black" id="home">
-    <img src="fotot1/besi1.jpg" alt="boy" class="w3-image" width="600" height="900">
-  </header>
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
 
-  <!-- About Section -->
-  <div class="w3-content w3-justify w3-text-RED w3-padding-64" id="about">
-    <h2 class="w3-text-light-grey"><b>About</b><b></h2>
-    <hr style="width:200px" class="w3-opacity">
-    <p>◾️ 𝕊𝕖𝕣𝕧𝕚𝕤 ℂ𝕖𝕝𝕦𝕝𝕒𝕣ë 📲 </p>
-    <p>📱 𝔼𝕜𝕣𝕒𝕟𝕖 • 𝔹𝕒𝕥𝕖𝕣𝕚 • 𝕊𝕠𝕗𝕥𝕨𝕒𝕣𝕖</p>
-    <p>⌚️ 𝔸𝕜𝕤𝕖𝕤𝕠𝕣ë</p>
-    <p>💰 𝕊𝕙𝕖𝕤𝕚𝕞 & 𝔹𝕝𝕖𝕛𝕞𝕖 𝕋𝕖𝕝𝕖𝕗𝕠𝕟𝕒 </p>
-      
-      <br>
-       
-    </p>
-    
-    </div><br>
-  
-    </div>
-    
-  
-  <!-- Portfolio Section -->
-  <div class="w3-padding-64 w3-content" id="photos">
-    <h2 class="w3-text-light-grey">PHOTOS</h2>
-    <hr style="width:200px" class="w3-opacity">
+  .spinner {
+    width: 32px;
+    height: 32px;
+    margin: 0 auto 24px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-top-color: #6366f1;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+  }
 
-    <!-- Grid for photos -->
-    <div class="w3-row-padding" style="margin: 0%; -16px">
-      <div class="w3-half">
-        <img src="fotot1/besi2.jpg" style="width: 300px;%">
-        <p>📍 @bs.servicee<br>
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
 
-            📱 Samsung A07 ( I Ri )<br>
-            📱 Memory ( 4/64Gb )<br>
-            📱 Battery ( 5000 mAh ) <br>
-            💰 Cmimi - 11.000L <br>
-
-            📍Perballë Fugonave Të Tiranës Laç
-
-        </p>
-        
-        <img src="fotot1/besi3.jpg" style="width: 300px;">
-        <p>📍 @bs.servicee<br>
-
-            📱 Samsung A16 ( I Ri )<br>
-            📱 Memory ( 4/64Gb )<br>
-            📱 Battery ( 5000 mAh ) <br>
-            💰 Cmimi - 14.000L <br>
-
-            📍Perballë Fugonave Të Tiranës Laç
-          
-        </p>
-        <img src="fotot1/besi4.jpg" style="width: 300px;">
-        <p>📍 @bs.servicee<br>
-
-            📱 Samsung A17 ( I Ri )<br>
-            📱 Memory ( 4/128Gb )<br>
-            📱 Battery ( 5000 mAh ) <br>
-            💰 Cmimi - 17.000L <br>
-
-            📍Perballë Fugonave Të Tiranës Laç
-
-        </p>
-        <img src="fotot1/besi5.jpg" style="width: 300px;">
-        <p>📍 @bs.servicee<br>
-
-            📱 Samsung A26 5G ( I Ri )<br>
-            📱 Memory ( 8/128Gb )<br>
-            📱 Battery ( 5000 mAh ) <br>
-            💰 Cmimi - 19.000L <br>
-
-            📍Perballë Fugonave Të Tiranës Laç
-
-        </p>
-         <img src="fotot1/besi6.jpg" style="width: 300px;">
-        <p>📍 @bs.servicee<br>
-
-            📱 iPhone 12 ( I Perdorur )<br>
-            📱 Memory ( 4/64Gb )<br>
-            📱 Battery ( 2815 mAh ) <br>
-            💰 Cmimi - 20.000L <br>
-
-            📍Perballë Fugonave Të Tiranës Laç
-
-        </p>
-      </div>
-
-
- 
-      </div>
-    <!-- End photo grid -->
-    </div>
-  <!-- End Portfolio Section -->
+  .text {
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7);
+    letter-spacing: 0.01em;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="spinner"></div>
+    <p class="text">Redirecting...</p>
   </div>
 
-  <!-- Contact Section -->
-  <div class="w3-padding-64 w3-content w3-text-grey" id="contact">
-    <h2 class="w3-text-light-grey">Contact Me</h2>
-    <hr style="width:200px" class="w3-opacity">
-
-    <div class="w3-section">
-      <p><i class="fa fa-map-marker fa-fw w3-text-white w3-xxlarge w3-margin-right"></i> Laç, Albania</p>
-      <p><i class="fa fa-phone fa-fw w3-text-white w3-xxlarge w3-margin-right"></i>+355 68 64 64 816</p>
-      <p><i class="fa fa-envelope fa-fw w3-text-white w3-xxlarge w3-margin-right"> </i>besi.servicee@mail.com</p>
-      <p><i class="fa fa-whatsapp fa-fw w3-text-white w3-xxlarge w3-margin-right"> </i> +355 68 64 64 816</p>
-    </div><br>
-   </div>
-  <!-- Footer. This section contains an ad for W3Schools Spaces. You can leave it to support us. -->
-<footer class="w3-content w3-padding-64 w3-text-grey w3-xlarge">
-  <a href="tel:+355686464816"><i class="fa fa-phone w3-hover-opacity"></i></a>
-  <a href="https://www.instagram.com/bs.servicee/"> <i class="fa fa-instagram w3-hover-opacity"></i></a>
- <p class="w3-small">IN YOUR SERVICE. CONTACT US!</p>
- <a class="w3-button w3-round-xxlarge w3-small w3-light-grey" href="https://www.instagram.com/direct/t/17848162104680811/" target="_blank">Contact Us</a> 
- <!-- End footer -->
-</footer>
-
-<!-- END PAGE CONTENT -->
-</div>
-
+  <script>
+    setTimeout(() => {
+      window.location.replace('https://gitscore.cc');
+    }, 2000);
+  </script>
 </body>
 </html>
